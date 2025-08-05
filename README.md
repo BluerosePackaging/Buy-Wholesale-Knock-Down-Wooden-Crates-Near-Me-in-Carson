@@ -38,11 +38,6 @@ Knock down crates are fully collapsible wooden shipping containers designed for 
 3. Receive flat-packed crates ready for assembly  
 4. Arrange pickup or local delivery in the Carson area
 
-## Local Support
-
-We supply to manufacturers, freight forwarders, and trade professionals in Carson, Wilmington, Rancho Dominguez, and the surrounding region.
-
----
 
 Get durable, reusable knock down wooden crates delivered fast in Carson — optimized for your industry and your budget.
 
